@@ -1,0 +1,1 @@
+Ponos is currently in closed beta. If you are interested in using our simple project management software, [contact us](ponossoftware.com).
