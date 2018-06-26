@@ -1,0 +1,5 @@
+# Why do we need yet another project management software?
+There is too much bloat in most software. JIRA, Wrike, and others are great - but they are trying to provide a solution to every problem. Ponos is simple and provides a solution to a single, simple problem. It is designed for small, collaborative teams who simply need a place to manage backlogs and active tasks.
+
+# What is different with Ponos?
+Ponos is very simple. It provides projects with tasks. No dogmatic process. It is truly meant to help small teams have a central place to manage their tasks and backlog. It is one step above email or a spreadsheet without all of the bloated features present in the rest of the category. My team didn't need all of that, we didn't want to pay for it - and I didn't want to own all of the headache of setting it up, understanding it and maintaining it. I just needed a place to track the incoming requests (backlog) and the active tasks.
