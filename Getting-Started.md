@@ -1,1 +1,1 @@
-Ponos is currently in closed beta. If you are interested in using our simple project management software, [contact us](http://ponossoftware.com).
+Ponos is currently screening all new registrations to ensure proper fit. If you are interested in using our simple project management software, [contact us](http://ponossoftware.com).
